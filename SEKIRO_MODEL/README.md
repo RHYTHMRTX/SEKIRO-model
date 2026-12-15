@@ -1,3 +1,11 @@
+(The code mostly works fine , Unfortunately my Laptop is very weak so my data was mostly faulty and was unable to even read my controller inputs most of the time , i had to turn down the screen resolution to very low ,{800 X 600}. You can train the data on colab as well , but mine wasnt even able to get valid data , there were few errors i had to face due to weak specifications of my laptop,
+
+             BUT WHOEVER BORROWS THIS FREE MODEL/CODE AND ACTUALLY BUILDS A BOT THAT BEAT ISSHIN PLS EMAIL ME AND SHOW THE FOOTAGE ,
+            I WASNT ABLE TO DO THIS BUT IF YOU ARE ABLE TO DO THIS PLS SHOW ME ALSO THAT YOU HAVE SUCCEEDED
+               I HOPE U MAY SUCCEED IN CREATING THE MODEL :)
+
+)
+
 # Sekiro Isshin Behavior-Cloning Pipeline
 
 A research/learning pipeline for behavior cloning in the single-player Sword
