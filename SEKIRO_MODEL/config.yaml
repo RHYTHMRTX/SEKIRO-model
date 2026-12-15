@@ -1,0 +1,72 @@
+disabled_actions: ["prosthetic_tool", "lock_on", "unused_interact", "unused_change_prosthetic", "unused_select", "unused_start", "unused_r3", "unused_btn10", "unused_btn11", "unused_item_prev", "unused_item_next", "unused_dpad_down", "unused_grapple"]
+drive_runs_dir: "./drive_runs"
+local_runs_dir: "./models"
+combo_window_frames: 4
+exclude_sessions: []
+record:
+  fps: 30
+  frame_size: [160, 90]
+  save_name: "isshin"
+  deadzone: 0.5
+  right_stick: false
+capture:
+  monitor_index: 1
+training:
+  runs_dir: "./models"
+  frame_stack: 4
+  frame_stride: 1
+  perilous_weight: 3.0
+  seed: 42
+  include_outcomes: ["win", "loss"]
+  trim_loss_tail_seconds: 3.0
+  win_weight: 2.0
+  idle_keep_ratio: 0.12
+  use_prev_action: false
+  batch_size: 32
+  epochs: 30
+  learning_rate: 0.001
+  patience: 3
+  num_workers: 0
+  mixed_precision: true
+play:
+  fps: 30
+  max_actions_per_second: 12
+  hysteresis: 0.1
+reward:
+  hit_taken: -5.0
+  final_death: -10.0
+  boss_hit: 1.0
+  boss_defeated: 10.0
+  posture_break: 2.0
+  time_penalty_per_second: -0.01
+  resurrection_prompt_seconds: 5.0
+  count_resurrection_as_death_only_after_prompt: true
+reward_rois:
+  player_vitality: [0, 0, 0, 0]
+  player_posture: [0, 0, 0, 0]
+  boss_vitality: [0, 0, 0, 0]
+  boss_posture: [0, 0, 0, 0]
+perilous:
+  roi: [0, 0, 0, 0]
+  color_order: "BGR"
+  red_min: 150
+  green_max: 120
+  blue_max: 140
+  red_green_delta: 40
+  min_red_fraction: 0.025
+rl:
+  episodes: 100
+  max_steps_per_episode: 1800
+  ppo_epochs: 4
+  minibatch_size: 64
+  learning_rate: 0.00003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_epsilon: 0.2
+  value_coefficient: 0.5
+  entropy_coefficient: 0.01
+  bc_kl_weight: 0.1
+  reward_clip: 10.0
+  boss_defeat_threshold: 1.0
+  vitality_hit_threshold: 1.0
+  posture_break_drop: 20.0

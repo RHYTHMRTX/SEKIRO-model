@@ -1,0 +1,13 @@
+torch
+torchvision
+numpy
+PyYAML
+Pillow
+pynput
+pygame
+dxcam
+mss
+vgamepad
+pywin32
+opencv-python
+scikit-learn
